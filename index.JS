@@ -32,12 +32,10 @@ interactive.forEach(el => {
     });
 });
 
-// 3. Matnlar uchun "Reveal" effekti
 gsap.registerPlugin(ScrollTrigger);
 
 const titles = document.querySelectorAll('h1');
 titles.forEach(title => {
-    // Har bir harfni alohida chiqarish (split text imitatsiyasi)
     gsap.from(title, {
         scrollTrigger: {
             trigger: title,
