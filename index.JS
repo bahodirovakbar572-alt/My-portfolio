@@ -17,7 +17,6 @@ gsap.ticker.add(() => {
     gsap.set(cursor, { css: { left: posX - 6, top: posY - 6 } });
 });
 
-// 2. Magnitli elementlar va Kursor effekti
 const interactive = document.querySelectorAll('button, a, li');
 interactive.forEach(el => {
     el.addEventListener('mouseenter', () => {
